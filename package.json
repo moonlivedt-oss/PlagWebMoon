@@ -1,0 +1,70 @@
+{
+  "name": "one-page-site-builder",
+  "displayName": "One Page Site Builder",
+  "description": "Конструктор одностраничных сайтов: 25 типов секций, интеграции (аналитика, WhatsApp/Telegram, карты), готовый контент, живой предпросмотр, SEO, cookie-баннер, эффекты и проверка доступности",
+  "version": "3.5.0",
+  "publisher": "your-publisher-id",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moonlivedt-oss/PlagWebMoon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moonlivedt-oss/PlagWebMoon/issues"
+  },
+  "homepage": "https://github.com/moonlivedt-oss/PlagWebMoon#readme",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "onepage.createSite",
+        "title": "Создать одностраничный сайт",
+        "category": "One Page Builder",
+        "icon": "$(globe)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "onepage.createSite",
+        "key": "ctrl+alt+w",
+        "mac": "cmd+alt+w"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "onepage.createSite",
+          "group": "navigation@10",
+          "when": "explorerResourceIsFolder || explorerViewletFocus"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "onepage.createSite"
+        }
+      ]
+    }
+  },
+  "keywords": [
+    "website",
+    "builder",
+    "html",
+    "css",
+    "landing page",
+    "one page",
+    "site generator",
+    "web development"
+  ],
+  "devDependencies": {
+    "@types/vscode": "^1.80.0"
+  }
+}
